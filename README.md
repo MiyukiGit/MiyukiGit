@@ -58,7 +58,7 @@ int main() {
 I'm a **CS student** from Malaysia, pursuing a **Bachelor of Computer Science (Hons.) in Software Engineering** at **Multimedia University (MMU)**. I like writing clean code (when it compiles), exploring how computers actually work under the hood, and slowly mastering the art of not Googling every error message.
 
 These days I'm building with C++, JavaScript and Python — from offline-first PWAs and web apps to C++ systems projects. Still early in the journey, but that's the fun part.
-(https://miyukigit.github.io/)
+[my portfolio](https://miyukigit.github.io/)
 <br clear="right"/>
 
 ---
